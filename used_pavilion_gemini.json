@@ -1,10 +1,10 @@
 {
   "アフガニスタン・イスラム共和国": {
     "summary": "[Gemini要約失敗: 403 Permission denied on the service. [reason: \"ACCESS_DENIED\"\ndomain: \"googleapis.com\"\nmetadata {\n  key: \"service\"\n  value: \"generativelanguage.googleapis.com\"\n}\n, locale: \"en-US\"\nmessage: \"Permission denied on the service.\"\n]]",
-    "timestamp": "2026-12-16T16:54:34.596297"
+    "timestamp": "2026-12-17T12:41:30.984793"
   },
   "ジンバブエ共和国": {
     "summary": "[Gemini要約失敗: 403 Permission denied on the service. [reason: \"ACCESS_DENIED\"\ndomain: \"googleapis.com\"\nmetadata {\n  key: \"service\"\n  value: \"generativelanguage.googleapis.com\"\n}\n, locale: \"en-US\"\nmessage: \"Permission denied on the service.\"\n]]",
-    "timestamp": "2026-12-16T16:54:36.721208"
+    "timestamp": "2026-12-17T12:41:33.180506"
   }
 }
